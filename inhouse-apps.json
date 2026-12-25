@@ -45,6 +45,7 @@
     {"pkg": "com.futamura.mukilock.mobile", "name": "向きロック", "repo": "fffuttta-design/mukilock-android-releases", "asset": "mukilock-mobile.apk", "category": "スマホの道具"},
     {"pkg": "com.futamura.nowget", "name": "NowGet", "repo": "fffuttta-design/nowget-releases", "asset": "nowget.apk", "category": "スマホの道具"},
     {"pkg": "jp.runstrategy.mybrowser", "name": "MyBrowser", "manifest": "https://github.com/fffuttta-design/MyBrowser-releases/releases/latest/download/version.json", "category": "スマホの道具"},
-    {"pkg": "jp.runstrategy.mycleaner", "name": "MyCleaner", "manifest": "https://runstrategy-mycleaner.vercel.app/app/version.json", "category": "スマホの道具"}
+    {"pkg": "jp.runstrategy.mycleaner", "name": "MyCleaner", "manifest": "https://runstrategy-mycleaner.vercel.app/app/version.json", "category": "スマホの道具"},
+    {"pkg": "com.futamura.myiphoneremote", "name": "iPhone操作", "repo": "fffuttta-design/myiphoneremote-releases", "asset": "MyIphoneRemote.apk", "category": "スマホの道具"}
   ]
 }

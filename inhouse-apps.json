@@ -26,7 +26,7 @@
     {"pkg": "com.takuharu.cooking", "name": "たくはるクッキング", "manifest": "https://takuharu-cooking.web.app/version.json", "apk": "https://takuharu-cooking.web.app/app-update.bin", "category": "健康・からだ"},
     {"pkg": "com.takuharu.calendar", "name": "たくはるカレンダー", "manifest": "https://takuharu-calendar.vercel.app/app/version.json", "category": "暮らし・学び"},
     {"pkg": "jp.runstrategy.mymembercard", "name": "MyMemberCard", "repo": "fffuttta-design/futakaiinsho-releases", "asset": "FutaKaiinsho.apk", "category": "暮らし・学び"},
-    {"pkg": "com.studytracker", "name": "MyStudy", "repo": "fffuttta-design/mystudy-releases", "asset": "mystudy.apk", "category": "暮らし・学び"},
+    {"pkg": "com.fffuttta.mystudy", "name": "MyStudy", "repo": "fffuttta-design/mystudy-releases", "asset": "mystudy.apk", "category": "暮らし・学び"},
     {"pkg": "jp.runstrategy.myalarm", "name": "MyAlarm", "repo": "fffuttta-design/futaalarm-releases", "asset": "futaalarm.apk", "category": "暮らし・学び"},
     {"pkg": "jp.runstrategy.mytimer", "name": "MyTimer", "repo": "fffuttta-design/futatimer-releases", "asset": "futatimer.apk", "category": "暮らし・学び"},
     {"pkg": "com.futamura.futamimi", "name": "ミミノート", "repo": "fffuttta-design/futamimi-releases", "asset": "FutaMimi.apk", "category": "暮らし・学び"},
@@ -45,7 +45,7 @@
     {"pkg": "com.futamura.mukilock.mobile", "name": "向きロック", "repo": "fffuttta-design/mukilock-android-releases", "asset": "mukilock-mobile.apk", "category": "スマホの道具"},
     {"pkg": "com.futamura.nowget", "name": "NowGet", "repo": "fffuttta-design/nowget-releases", "asset": "nowget.apk", "category": "スマホの道具"},
     {"pkg": "jp.runstrategy.mybrowser", "name": "MyBrowser", "manifest": "https://github.com/fffuttta-design/MyBrowser-releases/releases/latest/download/version.json", "category": "スマホの道具"},
-    {"pkg": "jp.runstrategy.mycleaner", "name": "MyCleaner", "manifest": "https://runstrategy-mycleaner.vercel.app/app/version.json", "category": "スマホの道具"},
+    {"pkg": "jp.runstrategy.mycleaner", "name": "MyApps", "manifest": "https://runstrategy-mycleaner.vercel.app/app/version.json", "category": "スマホの道具"},
     {"pkg": "com.futamura.myiphoneremote", "name": "iPhone操作", "repo": "fffuttta-design/myiphoneremote-releases", "asset": "MyIphoneRemote.apk", "category": "スマホの道具"}
   ],
   "windows": [

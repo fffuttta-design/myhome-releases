@@ -74,10 +74,9 @@
     {"name": "MyClibor", "packId": "FutaClibor"},
     {"name": "MyKit", "packId": "FutaKitApp"},
     {"name": "MyJump", "packId": "MyJump", "was": ["FutaJump"]},
-    {"name": "PC見張りくん", "packId": "MyPcWatch"},
+    {"name": "MemoryManager", "packId": "MyPcWatch"},
     {"name": "画像一括ダウンロード", "packId": "WebImageDownloader"},
     {"name": "マイマウス", "packId": "MyMouse"},
-    {"name": "MyCounter", "packId": "MyCounter"},
-    {"name": "MyCleaner", "packId": "MyCleanerWin"}
+    {"name": "MyCounter", "packId": "MyCounter"}
   ]
 }
